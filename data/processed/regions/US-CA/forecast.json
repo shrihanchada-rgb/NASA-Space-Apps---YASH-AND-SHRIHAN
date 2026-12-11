@@ -7,53 +7,53 @@
  "model": "mistralai/Timestral-5M",
  "model_revision": "bdd20cfc15a3fea0e4cb5ccef37f8d3ca7aa335f",
  "method_source": "Yashneil Gajjala's Califire forecast (yashneil75/califire, MIT), run on the harmonized daily count",
- "origin_date": "2026-12-09",
+ "origin_date": "2026-12-10",
  "note": "Forecast of the 7 days after the last day of the data; provisional NRT observations may be included. The current UTC day is incomplete.",
  "unit": "MODIS-equivalent hotspots (harmonized count) per day",
- "generated_utc": "2026-12-10T21:59:51+00:00",
+ "generated_utc": "2026-12-11T22:52:59+00:00",
  "warning": "Experimental forecast of satellite-detected activity; not a fire-risk forecast or emergency guidance.",
  "predictions": [
   {
-   "date": "2026-12-10",
-   "median": 23.725,
-   "q10": 5.415,
-   "q90": 64.272
-  },
-  {
    "date": "2026-12-11",
-   "median": 14.277,
-   "q10": 2.143,
-   "q90": 51.305
+   "median": 7.695,
+   "q10": 1.139,
+   "q90": 29.685
   },
   {
    "date": "2026-12-12",
-   "median": 9.702,
-   "q10": 1.134,
-   "q90": 40.814
+   "median": 6.494,
+   "q10": 0.79,
+   "q90": 27.468
   },
   {
    "date": "2026-12-13",
-   "median": 8.223,
-   "q10": 0.922,
-   "q90": 36.074
+   "median": 5.508,
+   "q10": 0.58,
+   "q90": 25.045
   },
   {
    "date": "2026-12-14",
-   "median": 10.907,
-   "q10": 1.349,
-   "q90": 45.101
+   "median": 7.526,
+   "q10": 0.89,
+   "q90": 32.21
   },
   {
    "date": "2026-12-15",
-   "median": 14.827,
-   "q10": 2.258,
-   "q90": 53.064
+   "median": 10.685,
+   "q10": 1.498,
+   "q90": 40.419
   },
   {
    "date": "2026-12-16",
-   "median": 14.649,
-   "q10": 2.26,
-   "q90": 54.003
+   "median": 11.082,
+   "q10": 1.553,
+   "q90": 40.836
+  },
+  {
+   "date": "2026-12-17",
+   "median": 8.789,
+   "q10": 1.087,
+   "q90": 36.558
   }
  ],
  "validation": {
@@ -61,9 +61,9 @@
   "pooled": {
    "timestral": {
     "n": 504,
-    "mae": 14.633612495210768,
-    "rmse": 30.277028955953682,
-    "bias": -0.3497131902290425
+    "mae": 14.63361316999093,
+    "rmse": 30.277030113136526,
+    "bias": -0.34971318076119673
    },
    "seasonal": {
     "n": 504,
@@ -73,17 +73,17 @@
    },
    "persistence": {
     "n": 504,
-    "mae": 14.377125057253762,
-    "rmse": 28.571167798228572,
-    "bias": -0.24882701147264602
+    "mae": 14.37712505607113,
+    "rmse": 28.571167797992185,
+    "bias": -0.248827011394687
    },
    "interval_10_90_coverage": 0.7638888888888888,
    "top_10_percent_threshold": 56.55607999999999,
    "top_10_percent_timestral": {
     "n": 51,
-    "mae": 74.25375879895826,
-    "rmse": 87.59362713360247,
-    "bias": -0.6717766494521111
+    "mae": 74.25376266975401,
+    "rmse": 87.59362949329426,
+    "bias": -0.6717766548067198
    },
    "top_10_percent_seasonal": {
     "n": 51,
@@ -93,9 +93,9 @@
    },
    "non_top_10_percent_timestral": {
     "n": 453,
-    "mae": 7.9214105934643575,
-    "rmse": 12.493814442533342,
-    "bias": -0.0066131961430985296
+    "mae": 7.921410908428196,
+    "rmse": 12.493815699982294,
+    "bias": -0.006613170884625622
    },
    "non_top_10_percent_seasonal": {
     "n": 453,
@@ -105,18 +105,18 @@
    },
    "non_top_10_percent_persistence": {
     "n": 453,
-    "mae": 8.85597423868874,
-    "rmse": 13.325675803481905,
-    "bias": 0.054292039354244176
+    "mae": 8.855974237372964,
+    "rmse": 13.32567580291801,
+    "bias": 0.05429203951525436
    }
   },
   "by_year": {
    "2023": {
     "timestral": {
      "n": 168,
-     "mae": 13.299092162971126,
-     "rmse": 27.070117043448533,
-     "bias": -0.3390255069154796
+     "mae": 13.299092006065447,
+     "rmse": 27.07011680625177,
+     "bias": -0.3390255179143278
     },
     "seasonal": {
      "n": 168,
@@ -135,9 +135,9 @@
    "2024": {
     "timestral": {
      "n": 168,
-     "mae": 14.759412722663651,
-     "rmse": 27.65226689488943,
-     "bias": -0.240448164276144
+     "mae": 14.759412975273811,
+     "rmse": 27.652267490018406,
+     "bias": -0.2404480786456058
     },
     "seasonal": {
      "n": 168,
@@ -156,9 +156,9 @@
    "2025": {
     "timestral": {
      "n": 168,
-     "mae": 15.842332599997523,
-     "rmse": 35.39288552840489,
-     "bias": -0.4634241818172837
+     "mae": 15.842334528633527,
+     "rmse": 35.39288821460725,
+     "bias": -0.46342422886711643
     },
     "seasonal": {
      "n": 168,
@@ -168,9 +168,9 @@
     },
     "persistence": {
      "n": 168,
-     "mae": 14.545582245374291,
-     "rmse": 32.44058876968107,
-     "bias": -0.38251905193774616
+     "mae": 14.545582241826397,
+     "rmse": 32.44058876905649,
+     "bias": -0.382519051721354
     },
     "interval_10_90_coverage": 0.8035714285714286
    }
