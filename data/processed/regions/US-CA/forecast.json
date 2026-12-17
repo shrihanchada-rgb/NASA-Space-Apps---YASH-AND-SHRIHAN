@@ -7,53 +7,53 @@
  "model": "mistralai/Timestral-5M",
  "model_revision": "bdd20cfc15a3fea0e4cb5ccef37f8d3ca7aa335f",
  "method_source": "Yashneil Gajjala's Califire forecast (yashneil75/califire, MIT), run on the harmonized daily count",
- "origin_date": "2026-12-15",
+ "origin_date": "2026-12-16",
  "note": "Forecast of the 7 days after the last day of the data; provisional NRT observations may be included. The current UTC day is incomplete.",
  "unit": "MODIS-equivalent hotspots (harmonized count) per day",
- "generated_utc": "2026-12-16T16:43:05+00:00",
+ "generated_utc": "2026-12-17T12:23:10+00:00",
  "warning": "Experimental forecast of satellite-detected activity; not a fire-risk forecast or emergency guidance.",
  "predictions": [
   {
-   "date": "2026-12-16",
-   "median": 9.714,
-   "q10": 1.566,
-   "q90": 35.802
-  },
-  {
    "date": "2026-12-17",
-   "median": 8.318,
-   "q10": 1.138,
-   "q90": 33.56
+   "median": 12.909,
+   "q10": 2.084,
+   "q90": 42.689
   },
   {
    "date": "2026-12-18",
-   "median": 5.856,
-   "q10": 0.6,
-   "q90": 26.358
+   "median": 7.676,
+   "q10": 0.827,
+   "q90": 32.209
   },
   {
    "date": "2026-12-19",
-   "median": 4.41,
-   "q10": 0.409,
-   "q90": 21.584
+   "median": 4.905,
+   "q10": 0.491,
+   "q90": 24.164
   },
   {
    "date": "2026-12-20",
-   "median": 4.138,
-   "q10": 0.324,
-   "q90": 21.166
+   "median": 4.101,
+   "q10": 0.372,
+   "q90": 21.451
   },
   {
    "date": "2026-12-21",
-   "median": 6.255,
-   "q10": 0.615,
-   "q90": 28.976
+   "median": 6.989,
+   "q10": 0.665,
+   "q90": 31.706
   },
   {
    "date": "2026-12-22",
-   "median": 8.08,
-   "q10": 0.938,
-   "q90": 34.202
+   "median": 9.887,
+   "q10": 1.203,
+   "q90": 37.755
+  },
+  {
+   "date": "2026-12-23",
+   "median": 11.326,
+   "q10": 1.549,
+   "q90": 41.147
   }
  ],
  "validation": {
